@@ -7,13 +7,13 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using Test.Properties;
+using To_Do_List.Properties;
 
-namespace Test
+namespace To_Do_List
 {
-    public partial class Form4 : Form
+    public partial class ToDoList : Form
     {
-        public Form4()
+        public ToDoList()
         {
             InitializeComponent();
         }
@@ -30,7 +30,11 @@ namespace Test
 
             lbTaskCompleted.Text = task.NumCompleted.ToString();
             lbNumberTask.Text = task.NumTasks.ToString();
-            int Progress = (task.NumCompleted * 100) / task.NumTasks;
+            int Progress;
+            if(task.NumTasks == 0)
+             Progress = 0;
+            else
+             { Progress = (task.NumCompleted * 100) / task.NumTasks; }
             lbProgress.Text =(Progress).ToString()+" %";
             progressBar1.Value=Progress;
 

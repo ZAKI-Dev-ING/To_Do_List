@@ -1,6 +1,6 @@
-﻿namespace Test
+﻿namespace  To_Do_List
 {
-    partial class Form4
+    partial class ToDoList
     {
         /// <summary>
         /// Required designer variable.
