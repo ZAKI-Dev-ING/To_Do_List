@@ -77,10 +77,7 @@ namespace To_Do_List
 
         }
 
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
+    
 
         private void checkedListBox1_ItemCheck(object sender, ItemCheckEventArgs e)
         {
